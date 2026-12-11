@@ -1,93 +1,71 @@
 # LEDBOX Bridge
 
-**LEDBOX Bridge** je aplikace pro Windows, která zajišťuje přenos údajů z webové aplikace **eZápis** do zobrazovacího zařízení **TECH4SPORT LEDbox**.
+**LEDBOX Bridge** je aplikace pro Windows, která propojuje zapisovatelský **eZápis ČVF** se sportovním displejem **TECH4SPORT LEDbox**.
 
-Aplikace přenáší zejména:
+Přenos probíhá automaticky: při utkání se na LED panelu zobrazují body, vyhrané sety, podávající družstvo, barvy družstev, oddechové časy, střídání a související události. Doplněk zajišťuje také návaznost na přestávky mezi sety a synchronizaci stran družstev.
 
-* aktuální skóre,
-* označení podávající strany,
-* oddechové časy,
-* střídání stran,
-* výsledky setů a další události zápasu.
+Řešení tvoří **dvě samostatně aktualizované součásti**:
 
-Řešení se skládá z aplikace LEDBOX Bridge pro Windows a rozšíření pro prohlížeč Google Chrome.
-
-## Stažení
-
-Aktuální verzi aplikace stáhnete zde:
-
-### [Stáhnout nejnovější verzi LEDBOX Bridge](https://github.com/tarapyr/ledbox-bridge-download/releases/latest)
-
-Na stránce vydání otevřete část **Assets**, kde najdete instalační program, dokumentaci a další soubory.
-
-Pro stažení není nutný účet na GitHubu.
-
-## Obsah vydání
-
-Jednotlivá vydání mohou obsahovat:
-
-* instalační program `LEDBOXBridge_Setup_*.exe`,
-* uživatelskou příručku ve formátu PDF,
-* rozšíření pro Google Chrome,
-* ukázkové nebo instruktážní video,
-* kontrolní součet instalačního souboru.
-
-## Systémové požadavky
-
-* operační systém Windows 10 nebo Windows 11,
-* webový prohlížeč Google Chrome,
-* zařízení TECH4SPORT LEDbox,
-* připojení počítače a LEDboxu podle pokynů v uživatelské příručce.
-
-Google Chrome je oficiálně podporovaný prohlížeč. Použití v Microsoft Edge může být možné, ale není primárně podporováno.
+| Součást | Aktuální ověřená verze | Oficiální instalace |
+| --- | --- | --- |
+| Aplikace LEDBOX Bridge pro Windows | **4.7.9 r2** | [Microsoft Store](https://apps.microsoft.com/detail/9MZ34PSJL3WM) |
+| Doplněk LEDBOX Bridge pro eZápis (Chrome / Edge) | **1.1.5** | [Chrome Web Store](https://chromewebstore.google.com/detail/mbjfajddbcemmlkdfeehfolabmahlalm) |
 
 ## Instalace
 
-1. Otevřete stránku [nejnovějšího vydání](https://github.com/tarapyr/ledbox-bridge-download/releases/latest).
-2. V části **Assets** stáhněte instalační soubor s příponou `.exe`.
-3. Spusťte stažený instalační program.
-4. Postupujte podle pokynů instalačního programu.
-5. Proveďte nastavení aplikace, rozšíření prohlížeče a připojení LEDboxu podle uživatelské příručky.
+1. Nainstalujte **LEDBOX Bridge** z [Microsoft Store](https://apps.microsoft.com/detail/9MZ34PSJL3WM) a spusťte jej.
+2. Nainstalujte rozšíření **LEDBOX Bridge pro eZápis** z [Chrome Web Store](https://chromewebstore.google.com/detail/mbjfajddbcemmlkdfeehfolabmahlalm) do prohlížeče **Google Chrome** nebo **Microsoft Edge**. V Edge může být nutné povolit rozšíření z jiných obchodů.
+3. V aplikaci LEDBOX Bridge nastavte IP adresu LEDboxu, ověřte spojení a inicializujte displej. Podle potřeby nastavte názvy a barvy družstev.
+4. Otevřete zapisovatelský eZápis a pracujte s ním obvyklým způsobem.
 
-Protože instalační program nemusí být opatřen komerčním digitálním podpisem, může systém Windows při prvním spuštění zobrazit upozornění **Windows chránil váš počítač**. V takovém případě zvolte **Další informace** a následně **Přesto spustit**.
+**Doplněk se spouští automaticky.** Jakmile je dostupná aplikace LEDBOX Bridge, připraví se na přenos a vyčká na zahájení utkání. Není nutné otevírat panel rozšíření ani přenos ručně zapínat. Při správné funkci se na stránce eZápisu nezobrazuje trvalé upozornění; při potížích je k dispozici nenápadné hlášení a rozšířená diagnostika.
 
-Instalační program stahujte pouze z tohoto oficiálního repozitáře.
+## Automatický přenos
+
+LEDBOX Bridge při běžném utkání přebírá:
+
+- aktuální skóre a počet vyhraných setů;
+- označení družstva na podání;
+- timeouty a střídání;
+- barvy družstev, pokud je v aplikaci zapnuta volba **Barva z eZápisu**;
+- zahájení a ukončení setů a návaznost na přestávky;
+- změnu stran družstev podle eZápisu, včetně rozhodujícího setu.
+
+Při zahájení nového utkání se počítadla předchozího zápasu automaticky vynulují. Ruční ovládání v aplikaci zůstává k dispozici pro servisní zásahy nebo záložní provoz. V 5. setu doporučujeme zkontrolovat správné umístění družstev na LED panelu.
+
+## Systémové požadavky
+
+- Windows 10 nebo Windows 11;
+- Google Chrome nebo Microsoft Edge s nainstalovaným doplňkem;
+- zařízení TECH4SPORT LEDbox;
+- síťové spojení počítače a LEDboxu podle uživatelského manuálu.
+
+Pro běžný provoz musí být aplikace LEDBOX Bridge spuštěná. Samotné zavření její ovládací karty v prohlížeči nemusí ukončit lokální službu.
 
 ## Aktualizace
 
-Pro kontrolu nové verze používejte stále stejný odkaz:
+Aplikaci **LEDBOX Bridge** aktualizuje **Microsoft Store**, doplněk **Chrome Web Store** prostřednictvím prohlížeče. Obě součásti mají nezávislé číslování verzí.
 
-https://github.com/tarapyr/ledbox-bridge-download/releases/latest
+Pro běžnou instalaci nepoužívejte starší samostatné instalační soubory EXE ani ručně načítané testovací ZIPy doplňku.
 
-Tento odkaz automaticky směřuje na nejnovější zveřejněné vydání.
+[Archiv starších vydání na GitHubu](https://github.com/tarapyr/ledbox-bridge-download/releases) je zachován pro historické účely; pro aktuální instalaci používejte odkazy na oficiální obchody uvedené výše.
 
-Před instalací nové verze doporučujeme přečíst popis změn uvedený u daného vydání.
+## Dokumentace
 
-## Dokumentace a video
+- [Aktuální uživatelský manuál – LEDBOX Bridge 4.7.9 r2 / doplněk 1.1.5 (PDF)](LEDBOX_Bridge_uzivatelsky_manual_4_7_9_r2_eZapis_1_1_5.pdf)
+- [Přehled změn doplňku 1.1.5](ZMENY_DOPLNEK_1_1_5.md)
+- [Zásady ochrany osobních údajů](https://tarapyr.github.io/ledbox-bridge-privacy/)
 
-Uživatelská příručka a ukázkové video jsou umístěny společně s instalačním programem v části **Releases**.
-
-Dokumentace obsahuje zejména:
-
-* instalaci aplikace,
-* instalaci a nastavení rozšíření prohlížeče,
-* připojení k LEDboxu,
-* spuštění přenosu z aplikace eZápis,
-* řešení běžných problémů.
+Manuál popisuje připojení a inicializaci LEDboxu, konfiguraci sítě a Wi-Fi, nastavení barev a obrázků, automatický přenos, záložní ruční ovládání i řešení problémů.
 
 ## Hlášení problémů
 
-Při hlášení problému uveďte:
+Pokud přenos nefunguje, zkontrolujte nejprve, že je spuštěn LEDBOX Bridge, rozšíření je povolené a LED panel je dostupný v síti. Pro podrobnější diagnostiku lze otevřít rozšířenou část panelu doplňku a uložit diagnostický záznam.
 
-* verzi aplikace LEDBOX Bridge,
-* verzi systému Windows,
-* použitý webový prohlížeč,
-* způsob připojení LEDboxu,
-* přesný popis problému,
-* případně snímek chybového hlášení.
+Při hlášení problému pomůže uvést verzi Windows aplikace i doplňku, použitý prohlížeč, způsob připojení LEDboxu, popis potíží a případně snímek chybového hlášení nebo diagnostický JSON.
 
-Pro nahlášení problému můžete použít záložku **Issues** tohoto repozitáře.
+Pro hlášení problémů je možné použít [Issues](https://github.com/tarapyr/ledbox-bridge-download/issues).
 
 ---
 
-Tento repozitář slouží pouze ke zveřejňování instalačních souborů, dokumentace a hotových verzí aplikace LEDBOX Bridge. Zdrojové soubory aplikace nejsou součástí tohoto veřejného repozitáře.
+Tento veřejný repozitář slouží k poskytování dokumentace, informací o vydáních a odkazů na oficiální instalace. Zdrojové kódy Windows aplikace ani prohlížečového doplňku zde nejsou zveřejněny.
